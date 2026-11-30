@@ -1,0 +1,9 @@
+{
+  "id": "tela-dividida-mobile",
+  "name": "Tela Dividida (Mobile)",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Abre duas notas ao mesmo tempo na mesma tela, inclusive no celular Android, com divisória ajustável.",
+  "author": "Davi",
+  "isDesktopOnly": false
+}
